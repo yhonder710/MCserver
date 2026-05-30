@@ -1,0 +1,78 @@
+[00:54:26] [Server thread/INFO]: ueuej[/172.18.0.1:59622] logged in with entity id 40 at (307.69999998807907, -35.0, 237.35865089829164)
+[00:54:26] [Server thread/INFO]: ueuej joined the game
+[01:02:00] [Server thread/INFO]: Phantom[/172.18.0.1:55176] logged in with entity id 1305 at (196.5388678691582, -53.0, 186.61170085218603)
+[01:02:00] [Server thread/INFO]: Phantom joined the game
+[01:02:01] [Server thread/WARN]: UUID of added entity already exists: dcx['Villager'/1456, l='ServerLevel[world]', x=11.42, y=67.00, z=111.96]
+[01:02:30] [Server thread/INFO]: Phantom lost connection: Timed out
+[01:02:30] [Server thread/INFO]: Phantom left the game
+[01:02:30] [Server thread/WARN]: handleDisconnection() called twice
+[01:03:35] [Server thread/INFO]: Phantom[/172.18.0.1:43138] logged in with entity id 1625 at (196.5388678691582, -53.0, 186.61170085218603)
+[01:03:35] [Server thread/INFO]: Phantom joined the game
+[01:04:03] [Server thread/INFO]: Phantom lost connection: You logged in from another location
+[01:04:03] [Server thread/INFO]: Phantom left the game
+[01:04:04] [Server thread/INFO]: Phantom[/172.18.0.1:54110] logged in with entity id 1804 at (196.5388678691582, -53.0, 186.61170085218603)
+[01:04:04] [Server thread/INFO]: Phantom joined the game
+[01:04:34] [Server thread/INFO]: Phantom lost connection: Timed out
+[01:04:34] [Server thread/INFO]: Phantom left the game
+[01:04:45] [Server thread/INFO]: Phantom[/172.18.0.1:44510] logged in with entity id 2016 at (196.5388678691582, -53.0, 186.61170085218603)
+[01:04:45] [Server thread/INFO]: Phantom joined the game
+[01:05:15] [Server thread/INFO]: Phantom lost connection: Timed out
+[01:05:15] [Server thread/INFO]: Phantom left the game
+[01:05:25] [Server thread/INFO]: Phantom[/172.18.0.1:50762] logged in with entity id 2227 at (196.5388678691582, -53.0, 186.61170085218603)
+[01:05:25] [Server thread/INFO]: Phantom joined the game
+[01:11:38] [Server thread/INFO]: Phantom has made the advancement [Cover Me with Diamonds]
+[01:12:27] [Server thread/INFO]: ueuej has made the advancement [Cover Me with Diamonds]
+[01:23:07] [Server thread/INFO]: ueuej lost connection: Disconnected
+[01:23:07] [Server thread/INFO]: ueuej left the game
+[01:24:24] [Server thread/INFO]: eber[/172.18.0.1:46050] logged in with entity id 5150 at (49.5, 72.0, 79.5)
+[01:24:24] [Server thread/INFO]: eber joined the game
+[01:24:27] [Server thread/INFO]: ueuej[/172.18.0.1:44482] logged in with entity id 5286 at (346.4628900443876, -53.0, 228.63092903312108)
+[01:24:27] [Server thread/INFO]: ueuej joined the game
+[01:26:38] [Server thread/INFO]: eber was shot by Skeleton
+[01:26:54] [Server thread/INFO]: eber lost connection: Disconnected
+[01:26:54] [Server thread/INFO]: eber left the game
+[01:27:02] [Server thread/INFO]: eber[/172.18.0.1:47796] logged in with entity id 6376 at (42.5, 72.0, 85.5)
+[01:27:02] [Server thread/INFO]: eber joined the game
+[01:27:18] [Server thread/INFO]: eber lost connection: Disconnected
+[01:27:18] [Server thread/INFO]: eber left the game
+[01:28:54] [Server thread/INFO]: ueuej has made the advancement [Sweet Dreams]
+[01:29:26] [Server thread/INFO]: Phantom has made the advancement [Sweet Dreams]
+[01:29:43] [Server thread/INFO]: ssii[/172.18.0.1:52252] logged in with entity id 7131 at (51.5, 72.0, 79.5)
+[01:29:43] [Server thread/INFO]: ssii joined the game
+[01:38:41] [Server thread/INFO]: ssii has made the advancement [Suit Up]
+[01:39:00] [Server thread/INFO]: ssii has made the advancement [Getting an Upgrade]
+[01:39:03] [Server thread/INFO]: ssii has made the advancement [Isn't It Iron Pick]
+[01:41:39] [Server thread/INFO]: ssii has made the advancement [Stone Age]
+[01:43:35] [Server thread/INFO]: ssii has made the advancement [Diamonds!]
+[01:44:47] [Server thread/WARN]: Phantom moved too quickly! 9.939916306626145,0.7531999805212024,2.5748792216033394
+[02:04:38] [Server thread/INFO]: ssii has made the advancement [Sweet Dreams]
+[02:19:59] [Server thread/INFO]: ssii has made the advancement [Acquire Hardware]
+[03:07:58] [Server thread/INFO]: Phantom has made the advancement [Not Today, Thank You]
+[03:26:26] [Server thread/INFO]: kpo710[/172.18.0.1:48540] logged in with entity id 34614 at (163.63364318535832, -50.0, 319.99729553769356)
+[03:26:26] [Server thread/INFO]: kpo710 joined the game
+[03:26:49] [Server thread/INFO]: [Not Secure] <kpo710> verga
+[03:29:55] [Server thread/INFO]: [Not Secure] <kpo710> q mogoon es este
+[03:30:04] [Server thread/INFO]: kpo710 has made the advancement [Sweet Dreams]
+[03:32:06] [Server thread/INFO]: kpo710 lost connection: Disconnected
+[03:32:06] [Server thread/INFO]: kpo710 left the game
+[03:37:31] [Server thread/INFO]: Phantom lost connection: Disconnected
+[03:37:31] [Server thread/INFO]: Phantom left the game
+[03:37:53] [Server thread/INFO]: ueuej lost connection: Disconnected
+[03:37:53] [Server thread/INFO]: ueuej left the game
+[03:38:49] [Server thread/INFO]: ssii lost connection: Disconnected
+[03:38:49] [Server thread/INFO]: ssii left the game
+[03:39:49] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[03:46:30] [RCON Listener #1/INFO]: Thread RCON Client /0:0:0:0:0:0:0:1 started
+[03:46:30] [Server thread/INFO]: [Rcon: Stopping the server]
+[03:46:30] [Server thread/INFO]: Stopping server
+[03:46:30] [RCON Client /0:0:0:0:0:0:0:1 #2/INFO]: Thread RCON Client /0:0:0:0:0:0:0:1 shutting down
+[03:46:30] [Server thread/INFO]: Saving players
+[03:46:30] [Server thread/INFO]: Saving worlds
+[03:46:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[03:46:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[03:46:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[03:46:30] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:46:30] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:46:30] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:46:30] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[03:46:31] [Server thread/INFO]: Thread RCON Listener stopped
